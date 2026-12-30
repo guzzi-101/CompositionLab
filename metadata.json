@@ -1,0 +1,6 @@
+{
+  "name": "U6 Melody Composition Studio",
+  "description": "A clean, interactive music notation and melody composition studio built for middle school students with Boomwhacker colors, note name helpers, step-time piano, always-on metronome, rubric checker, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
